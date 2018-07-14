@@ -1,1 +1,1 @@
-Not sure how a wiki works.
+Not sure how a wiki works. [[wiki style]]
