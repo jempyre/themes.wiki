@@ -1,1 +1,7 @@
-Not sure how a wiki works. [[wiki style]]
+## Themes
+
+[[jeh-profiler]]
+---
+
+[[jeh-logger]]
+---
